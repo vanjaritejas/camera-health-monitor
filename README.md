@@ -2,6 +2,12 @@
 
 **Knowing when a camera can't see, and saying why.**
 
+<p>
+  <a href="https://camera-health-monitor.streamlit.app"><img alt="Open the live web app" src="https://static.streamlit.io/badges/streamlit_badge_black_white.svg" height="32"></a>
+</p>
+
+**👉 Try it now: [camera-health-monitor.streamlit.app](https://camera-health-monitor.streamlit.app)**. Nothing to install: upload a photo or dashcam video, or add fog, glare or rain to a sample scene with a slider.
+
 [![Python 3.9+](https://img.shields.io/badge/python-3.9%2B-blue.svg)](https://www.python.org/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?logo=opencv&logoColor=white)
@@ -125,6 +131,10 @@ python scripts/evaluate.py     # writes reports/latest/results.md and figures
 ```
 
 ## Web app
+
+**Live version: [camera-health-monitor.streamlit.app](https://camera-health-monitor.streamlit.app)** (free hosting; if nobody has used it for a while it can take about 30 seconds to wake up). It runs the feature model.
+
+To run it on your own computer:
 
 ```bash
 pip install -r requirements-app.txt
