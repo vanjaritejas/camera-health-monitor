@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.venv/
+data/
+models/features_*.npz
+models/*.pt
+models/*.onnx
+reports/latest/
+*.mp4
+!reports/sample_run/*.gif
+.claude/
+.DS_Store
+.pytest_cache/
+*.egg-info/

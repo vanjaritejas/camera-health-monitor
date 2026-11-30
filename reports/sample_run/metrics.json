@@ -1,0 +1,366 @@
+{
+  "data_source": "offline-fallback",
+  "frame": {
+    "feature_model": {
+      "metrics": {
+        "cause_accuracy": 0.9485714285714286,
+        "cause_macro_f1": 0.9486424025704299,
+        "severity_mae": 0.07451772258973187,
+        "detection_auroc": 0.9616981481481482,
+        "false_alarm_rate@70": 0.07333333333333333,
+        "miss_rate@70_sev>=0.4": 0.008744038155802861
+      },
+      "acc_by_severity": {
+        "0.15-0.30": 0.855457227138643,
+        "0.30-0.45": 0.9720496894409938,
+        "0.45-0.60": 0.9846625766871165,
+        "0.60-0.75": 0.9930313588850174,
+        "0.75-0.90": 0.9935897435897436,
+        "0.90-1.00": 0.985981308411215
+      },
+      "confusion": [
+        [
+          0.8733333333333333,
+          0.0,
+          0.006666666666666667,
+          0.023333333333333334,
+          0.03333333333333333,
+          0.06333333333333334,
+          0.0
+        ],
+        [
+          0.0033333333333333335,
+          0.9833333333333333,
+          0.0,
+          0.013333333333333334,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.02,
+          0.0,
+          0.9666666666666667,
+          0.0,
+          0.013333333333333334,
+          0.0,
+          0.0
+        ],
+        [
+          0.043333333333333335,
+          0.0,
+          0.0,
+          0.9333333333333333,
+          0.0,
+          0.016666666666666666,
+          0.006666666666666667
+        ],
+        [
+          0.04,
+          0.0,
+          0.016666666666666666,
+          0.0033333333333333335,
+          0.9333333333333333,
+          0.006666666666666667,
+          0.0
+        ],
+        [
+          0.013333333333333334,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.9866666666666667,
+          0.0
+        ],
+        [
+          0.0,
+          0.0033333333333333335,
+          0.0,
+          0.03,
+          0.0,
+          0.0033333333333333335,
+          0.9633333333333334
+        ]
+      ]
+    },
+    "threshold_baseline": {
+      "metrics": {
+        "cause_accuracy": 0.40904761904761905,
+        "cause_macro_f1": 0.3696256087417365,
+        "severity_mae": 0.30817847230399603,
+        "detection_auroc": 0.7694722222222221,
+        "false_alarm_rate@70": 0.09,
+        "miss_rate@70_sev>=0.4": 0.43481717011128773
+      },
+      "acc_by_severity": {
+        "0.15-0.30": 0.31268436578171094,
+        "0.30-0.45": 0.2453416149068323,
+        "0.45-0.60": 0.25766871165644173,
+        "0.60-0.75": 0.3588850174216028,
+        "0.75-0.90": 0.4391025641025641,
+        "0.90-1.00": 0.397196261682243
+      },
+      "confusion": [
+        [
+          0.8833333333333333,
+          0.0033333333333333335,
+          0.013333333333333334,
+          0.08,
+          0.016666666666666666,
+          0.0033333333333333335,
+          0.0
+        ],
+        [
+          0.023333333333333334,
+          0.32666666666666666,
+          0.0,
+          0.016666666666666666,
+          0.11666666666666667,
+          0.0,
+          0.5166666666666667
+        ],
+        [
+          0.4066666666666667,
+          0.21333333333333335,
+          0.31,
+          0.03333333333333333,
+          0.013333333333333334,
+          0.0,
+          0.023333333333333334
+        ],
+        [
+          0.5366666666666666,
+          0.0,
+          0.0,
+          0.03,
+          0.0,
+          0.0033333333333333335,
+          0.43
+        ],
+        [
+          0.84,
+          0.0,
+          0.006666666666666667,
+          0.02666666666666667,
+          0.04666666666666667,
+          0.006666666666666667,
+          0.07333333333333333
+        ],
+        [
+          0.1,
+          0.0,
+          0.0033333333333333335,
+          0.5533333333333333,
+          0.0,
+          0.3433333333333333,
+          0.0
+        ],
+        [
+          0.04666666666666667,
+          0.0,
+          0.0033333333333333335,
+          0.0033333333333333335,
+          0.023333333333333334,
+          0.0,
+          0.9233333333333333
+        ]
+      ]
+    }
+  },
+  "speed": {
+    "mean_ms": 18.636941695002633,
+    "p95_ms": 20.49958595005137,
+    "fps_single_core": 53.65687226827259,
+    "input": "frames resized to 320 px wide before feature extraction"
+  },
+  "perception": {
+    "pairs": 600,
+    "spearman_health_model_vs_retention": 0.6973920649591362,
+    "spearman_health_baseline_vs_retention": 0.600903721441321,
+    "retention_by_status": {
+      "CRITICAL (<40)": {
+        "n": 270,
+        "mean_retention": 0.3444344152107569
+      },
+      "DEGRADED (40-70)": {
+        "n": 184,
+        "mean_retention": 0.5295000839619385
+      },
+      "OK (>=70)": {
+        "n": 146,
+        "mean_retention": 0.7674481135710552
+      }
+    },
+    "by_cause": {
+      "fog": {
+        "spearman": 0.920415413691431,
+        "retention_when_critical": 0.02367949793214732
+      },
+      "glare": {
+        "spearman": 0.8896729672967295,
+        "retention_when_critical": 0.47230087754981087
+      },
+      "rain": {
+        "spearman": 0.8830363036303629,
+        "retention_when_critical": 0.49723687130277444
+      },
+      "soiling": {
+        "spearman": 0.7138193819381936,
+        "retention_when_critical": 0.5859924493584816
+      },
+      "low_light": {
+        "spearman": 0.8801826588178193,
+        "retention_when_critical": 0.4353572973391086
+      },
+      "blur": {
+        "spearman": 0.8526125121885597,
+        "retention_when_critical": 0.06704578529750549
+      }
+    }
+  },
+  "alerts": {
+    "feature_model": {
+      "blur": {
+        "clips": 8,
+        "detection_rate": 1.0,
+        "median_latency_frames": -7.5,
+        "median_latency_ms": -250.0,
+        "median_severity_at_alert": 0.2191011235955056,
+        "p90_severity_at_alert": 0.3741573033707865,
+        "premature_rate": 0.0
+      },
+      "clear": {
+        "clips": 12,
+        "clips_with_false_alarm": 0.08333333333333333,
+        "frames_in_alert": 0.08222222222222222
+      },
+      "fog": {
+        "clips": 8,
+        "detection_rate": 1.0,
+        "median_latency_frames": 3.5,
+        "median_latency_ms": 116.66666666666667,
+        "median_severity_at_alert": 0.3426966292134831,
+        "p90_severity_at_alert": 0.35168539325842696,
+        "premature_rate": 0.0
+      },
+      "glare": {
+        "clips": 8,
+        "detection_rate": 1.0,
+        "median_latency_frames": 4.0,
+        "median_latency_ms": 133.33333333333334,
+        "median_severity_at_alert": 0.348314606741573,
+        "p90_severity_at_alert": 0.35168539325842696,
+        "premature_rate": 0.125
+      },
+      "low_light": {
+        "clips": 8,
+        "detection_rate": 1.0,
+        "median_latency_frames": 5.5,
+        "median_latency_ms": 183.33333333333334,
+        "median_severity_at_alert": 0.3651685393258427,
+        "p90_severity_at_alert": 0.3707865168539326,
+        "premature_rate": 0.125
+      },
+      "rain": {
+        "clips": 8,
+        "detection_rate": 1.0,
+        "median_latency_frames": 6.0,
+        "median_latency_ms": 200.0,
+        "median_severity_at_alert": 0.3707865168539326,
+        "p90_severity_at_alert": 0.39999999999999997,
+        "premature_rate": 0.0
+      },
+      "soiling": {
+        "clips": 8,
+        "detection_rate": 1.0,
+        "median_latency_frames": 5.0,
+        "median_latency_ms": 166.66666666666666,
+        "median_severity_at_alert": 0.3595505617977528,
+        "p90_severity_at_alert": 0.42134831460674155,
+        "premature_rate": 0.0
+      },
+      "ALL_DEGRADED": {
+        "clips": 48,
+        "detection_rate": 1.0,
+        "median_latency_frames": 4.0,
+        "median_latency_ms": 133.33333333333334,
+        "median_severity_at_alert": 0.348314606741573,
+        "p90_severity_at_alert": 0.3853932584269663,
+        "premature_rate": 0.041666666666666664,
+        "cause_correct_at_first_alert": 0.9791666666666666
+      }
+    },
+    "threshold_baseline": {
+      "blur": {
+        "clips": 8,
+        "detection_rate": 0.875,
+        "median_latency_frames": 3.0,
+        "median_latency_ms": 100.0,
+        "median_severity_at_alert": 0.33707865168539325,
+        "p90_severity_at_alert": 0.8606741573033707,
+        "premature_rate": 0.0
+      },
+      "clear": {
+        "clips": 12,
+        "clips_with_false_alarm": 0.08333333333333333,
+        "frames_in_alert": 0.08222222222222222
+      },
+      "fog": {
+        "clips": 8,
+        "detection_rate": 1.0,
+        "median_latency_frames": 1.0,
+        "median_latency_ms": 33.333333333333336,
+        "median_severity_at_alert": 0.3146067415730337,
+        "p90_severity_at_alert": 0.3438202247191011,
+        "premature_rate": 0.0
+      },
+      "glare": {
+        "clips": 8,
+        "detection_rate": 1.0,
+        "median_latency_frames": 41.5,
+        "median_latency_ms": 1383.3333333333333,
+        "median_severity_at_alert": 0.7696629213483146,
+        "p90_severity_at_alert": 0.8438202247191011,
+        "premature_rate": 0.125
+      },
+      "low_light": {
+        "clips": 8,
+        "detection_rate": 1.0,
+        "median_latency_frames": -5.0,
+        "median_latency_ms": -166.66666666666666,
+        "median_severity_at_alert": 0.24719101123595505,
+        "p90_severity_at_alert": 0.43595505617977526,
+        "premature_rate": 0.125
+      },
+      "rain": {
+        "clips": 8,
+        "detection_rate": 0.0,
+        "median_latency_frames": null,
+        "median_latency_ms": null,
+        "median_severity_at_alert": null,
+        "p90_severity_at_alert": null,
+        "premature_rate": 0.0
+      },
+      "soiling": {
+        "clips": 8,
+        "detection_rate": 0.0,
+        "median_latency_frames": null,
+        "median_latency_ms": null,
+        "median_severity_at_alert": null,
+        "p90_severity_at_alert": null,
+        "premature_rate": 0.0
+      },
+      "ALL_DEGRADED": {
+        "clips": 48,
+        "detection_rate": 0.6458333333333334,
+        "median_latency_frames": 2.0,
+        "median_latency_ms": 66.66666666666667,
+        "median_severity_at_alert": 0.3258426966292135,
+        "p90_severity_at_alert": 0.8202247191011236,
+        "premature_rate": 0.041666666666666664,
+        "cause_correct_at_first_alert": 0.5806451612903226
+      }
+    }
+  }
+}

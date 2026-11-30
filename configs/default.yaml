@@ -1,0 +1,38 @@
+# Camera Health Monitor configuration. Every key can be overridden on the CLI,
+# e.g.  python scripts/train.py --set data.n_train=20000 data.images=/data/bdd_clean
+
+data:
+  images: null            # folder of CLEAN images (clear, daytime, clean lens). null = offline fallback
+  val_images: null        # optional separate folder for validation; otherwise split `images` by image
+  limit: null             # cap the number of base images loaded (null = all)
+  procedural_scenes: 200  # only used by the offline fallback
+  val_fraction: 0.2
+  n_train: 8400           # synthetic training samples (balanced over 7 classes)
+  n_val: 2100
+  severity_range: [0.15, 1.0]
+  seed: 42
+  workers: 0              # 0 = all CPU cores minus one
+
+model:
+  max_iter: 400
+  learning_rate: 0.06
+  max_leaf_nodes: 31
+
+monitor:
+  alpha: 0.3
+  degraded_below: 70
+  critical_below: 40
+  hysteresis: 6
+  escalate_frames: 3
+  recover_frames: 15
+
+eval:
+  clips_per_cause: 8       # synthetic video clips per degradation for alert-latency tests
+  clean_clips: 12          # healthy clips for false-alarm tests
+  clip_frames: [30, 90, 30]  # clean, ramp, hold
+  perception_pairs: 600    # clean/degraded pairs for the perception-retention check
+  fps: 30
+
+output:
+  model_dir: models
+  report_dir: reports/latest

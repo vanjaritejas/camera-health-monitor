@@ -1,0 +1,66 @@
+{
+  "data_source": "offline-fallback",
+  "n_features": 45,
+  "validation": {
+    "feature_model": {
+      "cause_accuracy": 0.9485714285714286,
+      "cause_macro_f1": 0.9486424025704299,
+      "severity_mae": 0.07451772258973187,
+      "detection_auroc": 0.9616981481481482,
+      "false_alarm_rate@70": 0.07333333333333333,
+      "miss_rate@70_sev>=0.4": 0.008744038155802861
+    },
+    "threshold_baseline": {
+      "cause_accuracy": 0.40904761904761905,
+      "cause_macro_f1": 0.3696256087417365,
+      "severity_mae": 0.30817847230399603,
+      "detection_auroc": 0.7694722222222221,
+      "false_alarm_rate@70": 0.09,
+      "miss_rate@70_sev>=0.4": 0.43481717011128773
+    }
+  },
+  "baseline_rules": [
+    {
+      "feature": "mean",
+      "cause": "low_light",
+      "high": false,
+      "thr": 0.2808123826980591,
+      "full": 0.2154783308506012
+    },
+    {
+      "feature": "frac_saturated",
+      "cause": "glare",
+      "high": true,
+      "thr": 0.03645963594317436,
+      "full": 0.08517231047153473
+    },
+    {
+      "feature": "dark_channel_mean",
+      "cause": "fog",
+      "high": true,
+      "thr": 0.45285141468048096,
+      "full": 0.32559895515441895
+    },
+    {
+      "feature": "log_lap_var",
+      "cause": "blur",
+      "high": false,
+      "thr": -4.280212879180908,
+      "full": 3.1837081909179688
+    },
+    {
+      "feature": "cell_sharp_min",
+      "cause": "soiling",
+      "high": false,
+      "thr": -8.640815734863281,
+      "full": 0.5207223892211914
+    },
+    {
+      "feature": "bright_residual_frac",
+      "cause": "rain",
+      "high": true,
+      "thr": 0.10305455327033997,
+      "full": 0.01948017068207264
+    }
+  ]
+}

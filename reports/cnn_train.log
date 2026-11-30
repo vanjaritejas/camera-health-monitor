@@ -1,0 +1,19 @@
+No data.images set: using the offline fallback (procedural scenes + scikit-image photos).
+For real results, point data.images at clean driving images (see README).
+device=mps amp=False train=16800/epoch val=2100 source=offline-fallback
+epoch  1/15  loss 0.8627  val acc 0.978  val sev MAE 0.106  (171s)
+epoch  2/15  loss 0.3234  val acc 0.975  val sev MAE 0.059  (174s)
+epoch  3/15  loss 0.2978  val acc 0.971  val sev MAE 0.057  (177s)
+epoch  4/15  loss 0.2899  val acc 0.939  val sev MAE 0.092  (179s)
+epoch  5/15  loss 0.2876  val acc 0.976  val sev MAE 0.055  (178s)
+epoch  6/15  loss 0.2825  val acc 0.978  val sev MAE 0.051  (178s)
+epoch  7/15  loss 0.2787  val acc 0.977  val sev MAE 0.052  (182s)
+epoch  8/15  loss 0.2796  val acc 0.977  val sev MAE 0.047  (176s)
+epoch  9/15  loss 0.2741  val acc 0.972  val sev MAE 0.050  (179s)
+epoch 10/15  loss 0.2714  val acc 0.976  val sev MAE 0.042  (177s)
+epoch 11/15  loss 0.2679  val acc 0.979  val sev MAE 0.042  (178s)
+epoch 12/15  loss 0.2681  val acc 0.981  val sev MAE 0.042  (178s)
+epoch 13/15  loss 0.2668  val acc 0.977  val sev MAE 0.043  (189s)
+epoch 14/15  loss 0.2654  val acc 0.980  val sev MAE 0.042  (182s)
+epoch 15/15  loss 0.2656  val acc 0.980  val sev MAE 0.042  (176s)
+Best checkpoint saved to models/cnn.pt
